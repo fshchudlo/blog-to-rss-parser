@@ -641,5 +641,26 @@
       <pubDate>01 Oct 26 12:00 UTC</pubDate>
       <content xmlns="http://search.yahoo.com/mrss/" url="https://blog.bitdrift.dev/v/2767476655122760887/assets/posts/end-to-end-observability/feature-end-to-end-observability-mobile@1x.webp" medium="image"></content>
     </item>
+    <item>
+      <title>Announcing Android crash profiling</title>
+      <link>https://blog.bitdrift.dev/post/android-crash-profiling</link>
+      <description>Matt Klein</description>
+      <pubDate>30 Nov 26 12:00 UTC</pubDate>
+      <content xmlns="http://search.yahoo.com/mrss/" url="https://blog.bitdrift.dev/v/10308381315024211074/assets/posts/android-crash-profiling/feature-crash-profile-oom-mobile@1x.webp" medium="image"></content>
+    </item>
+    <item>
+      <title>Debugging iOS crash reports with LLDB and Xcode</title>
+      <link>https://blog.bitdrift.dev/post/debug-ios-crash-report</link>
+      <description>delisa</description>
+      <pubDate>16 Nov 26 13:26 UTC</pubDate>
+      <content xmlns="http://search.yahoo.com/mrss/" url="https://blog.bitdrift.dev/v/10308381315024211074/assets/posts/debug-ios-crash-report/feature-debug-ios-crash-report-mobile@1x.webp" medium="image"></content>
+    </item>
+    <item>
+      <title>Bringing WebView observability into mobile sessions</title>
+      <link>https://blog.bitdrift.dev/post/announcing-webview-support</link>
+      <description>Jackson Hardaker</description>
+      <pubDate>06 Nov 26 12:00 UTC</pubDate>
+      <content xmlns="http://search.yahoo.com/mrss/" url="https://blog.bitdrift.dev/v/10308381315024211074/assets/posts/announcing-webview-support/feature-webview-observability-mobile@1x.webp" medium="image"></content>
+    </item>
   </channel>
 </rss>
